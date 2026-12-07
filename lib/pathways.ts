@@ -142,7 +142,7 @@ export const categories: Category[] = [
   cat({
     slug: 'biomolecules',
     name: 'Biomolecules',
-    tagline: 'The molecules of life, before metabolism begins',
+    tagline: 'The Molecules of Life',
     image: '/images/biomolecules.jpg',
     items: [
       'Water',
