@@ -137,6 +137,22 @@ function cat(o: {
 }
 
 export const categories: Category[] = [
+  // First-semester material (생체분자), placed ahead of metabolism: the
+  // molecules themselves, before the pathways that make and break them.
+  cat({
+    slug: 'biomolecules',
+    name: 'Biomolecules',
+    tagline: 'The molecules of life, before metabolism begins',
+    image: '/images/biomolecules.jpg',
+    items: [
+      'Water',
+      'Carbohydrates',
+      'Lipids',
+      'Proteins',
+      'Enzymes',
+      'Nucleic Acids',
+    ],
+  }),
   cat({
     slug: 'metabolism',
     name: 'Metabolism',

@@ -116,7 +116,7 @@ export function MacromoleculeSlider() {
   const canNext = index < maxIndex
 
   // Which covers are on screen, out of all of them. Counting positions instead
-  // would stop the tally short of the total — six stops hold nine categories —
+  // would stop the tally short of the total — seven stops hold ten categories —
   // and would make the total shrink as the window widens.
   const first = index + 1
   const last = Math.min(index + visible, count)
